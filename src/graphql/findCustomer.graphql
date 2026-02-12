@@ -1,0 +1,24 @@
+query findCustomer($query: String!) {
+  customers(first: 1, query: $query) {
+    edges {
+      node {
+        id
+        firstName
+        lastName
+        email
+        defaultAddress {
+          id
+          firstName
+          lastName
+          address1
+          address2
+          city
+          province
+          country
+          zip
+          phone
+        }
+      }
+    }
+  }
+}

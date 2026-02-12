@@ -1,0 +1,42 @@
+mutation draftOrderCreate($input: DraftOrderInput!) {
+  draftOrderCreate(input: $input) {
+    draftOrder {
+      id
+      name
+      invoiceUrl
+      status
+      totalPriceSet {
+        shopMoney {
+          amount
+          currencyCode
+        }
+      }
+      customer {
+        id
+        email
+      }
+      lineItems(first: 10) {
+        edges {
+          node {
+            name
+            quantity
+            originalTotal
+            discountedTotal
+          }
+        }
+      }
+      shippingLine {
+        title
+        originalPriceSet {
+          shopMoney {
+            amount
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

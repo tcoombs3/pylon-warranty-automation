@@ -1,0 +1,22 @@
+{
+  "name": "pylon-warranty-automation",
+  "version": "1.0.0",
+  "description": "Pylon sidebar app that automates Shopify warranty claim creation (draft orders, discounts, invoicing)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "pylon",
+    "shopify",
+    "warranty",
+    "automation"
+  ],
+  "author": "tcoombs3",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1"
+  }
+}
